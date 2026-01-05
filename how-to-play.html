@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Play - Six-Seven Memory Game</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #000000;
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            max-width: 800px;
+            width: 100%;
+            margin: 0 auto;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 8px;
+            font-size: 28px;
+            font-weight: 600;
+        }
+        
+        .subtitle {
+            color: #666;
+            margin-bottom: 25px;
+            font-size: 15px;
+        }
+        
+        .download-section {
+            background: #000000;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            margin-bottom: 30px;
+            color: white;
+        }
+        
+        .download-section h2 {
+            color: white;
+            margin-bottom: 12px;
+            font-size: 22px;
+            font-weight: 600;
+        }
+        
+        .download-section p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 18px;
+            font-size: 15px;
+        }
+        
+        .app-store-button {
+            display: inline-block;
+            background: white;
+            color: #000;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 16px;
+            transition: background 0.2s;
+        }
+        
+        .app-store-button:hover {
+            background: #f0f0f0;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        
+        .section-title {
+            color: #000;
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 12px;
+        }
+        
+        .item-icon {
+            font-size: 18px;
+            margin-right: 12px;
+            margin-top: 2px;
+            color: #000;
+            min-width: 24px;
+        }
+        
+        .item-text {
+            color: #555;
+            line-height: 1.7;
+            flex: 1;
+        }
+        
+        .item-text .bold {
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .footer {
+            margin-top: 35px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            text-align: center;
+            color: #999;
+            font-size: 13px;
+        }
+        
+        .footer-links {
+            margin-top: 10px;
+        }
+        
+        .footer-links a {
+            color: #000;
+            text-decoration: none;
+            margin: 0 8px;
+            font-weight: 500;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            .section-title {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>How to Play</h1>
+        <p class="subtitle">Six-Seven Memory Game</p>
+        
+        <div class="download-section">
+            <h2>Download the Game</h2>
+            <p>Get Six-Seven Memory Game on the App Store and start training your memory today!</p>
+            <a href="https://apps.apple.com/app/id6757370239" class="app-store-button" target="_blank" rel="noopener noreferrer">
+                Download on App Store
+            </a>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Objective</h2>
+            <div class="item">
+                <span class="item-icon">💡</span>
+                <div class="item-text">Train your memory by remembering unique rules for each number.</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">✓</span>
+                <div class="item-text">Perform the correct action when each number appears.</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">➕</span>
+                <div class="item-text">Each round adds new rules, making the game progressively challenging.</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">▶</span>
+                <div class="item-text">Start with simple rules: Tap numbers 1-5, Swipe Up for 6, Swipe Down for 7</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">📝</span>
+                <div class="item-text">All numbers begin with Tap. Each round, some numbers may be reassigned to a new action. Each number can have only one action, and once reassigned, it stays for the rest of the game.</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Rules</h2>
+            <div class="item">
+                <span class="item-icon">●</span>
+                <div class="item-text"><span class="bold">Tap:</span> This is the base rule for all numbers. Click on the number</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">←</span>
+                <div class="item-text"><span class="bold">Swipe Left:</span> Swipe the number to the left</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">→</span>
+                <div class="item-text"><span class="bold">Swipe Right:</span> Swipe the number to the right</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">↑</span>
+                <div class="item-text"><span class="bold">Swipe Up:</span> Swipe the number upward</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">↓</span>
+                <div class="item-text"><span class="bold">Swipe Down:</span> Swipe the number downward</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">⏳</span>
+                <div class="item-text"><span class="bold">Long Press:</span> Hold the number or press longer</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">⏸</span>
+                <div class="item-text"><span class="bold">No Action:</span> Do nothing (or use skip button)</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Power-Ups</h2>
+            <div class="item">
+                <span class="item-icon">👁</span>
+                <div class="item-text"><span class="bold">Eye:</span> Reveals the rules for upcoming numbers</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">🛡</span>
+                <div class="item-text"><span class="bold">Shield:</span> Protects you from losing a life</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">⏭</span>
+                <div class="item-text"><span class="bold">Skip:</span> Automatically skips numbers</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">💣</span>
+                <div class="item-text"><span class="bold">Bomb:</span> Disables a number (so you don't need to remember the rule for it)</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">💎</span>
+                <div class="item-text"><span class="bold">Diamond:</span> Rewards gold</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Tips</h2>
+            <div class="item">
+                <span class="item-icon">⚡</span>
+                <div class="item-text">Use power-ups strategically to help you progress</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">📈</span>
+                <div class="item-text">Upgrade your power-ups to make them more powerful</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">🔄</span>
+                <div class="item-text">Practice regularly to improve your memory</div>
+            </div>
+            <div class="item">
+                <span class="item-icon">💰</span>
+                <div class="item-text">Watch ads or share the app to earn gold for upgrades</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2026 Six-Seven Memory Game. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a> |
+                <a href="support.html">Support</a> |
+                <a href="privacy-policy.html">Privacy Policy</a> |
+                <a href="data-privacy.html">Data Privacy</a> |
+                <a href="imprint.html">Imprint</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
